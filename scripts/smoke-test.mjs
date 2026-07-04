@@ -8,7 +8,7 @@ for (const [name, content] of [['index.html', html], ['src/app.js', js], ['src/s
   if (!content.trim()) throw new Error(`${name} is empty`);
 }
 
-for (const token of ['阿加莎的毒药', 'classicStories', 'relationChanges', 'renderGraph']) {
+for (const token of ['罗密欧与朱丽叶', 'classicStories', 'relationChanges', 'renderGraph']) {
   if (!js.includes(token)) throw new Error(`Missing expected token: ${token}`);
 }
 
